@@ -4,6 +4,10 @@ Barbarian Blaster is a small 3D/2.5D tower-defense style game built with **Godot
 You place turrets that automatically track and fire at barbarians marching along a fixed path toward your base.  
 If too many barbarians reach the base, you lose; if you hold out, you win.
 
+### Screenshot
+
+![Gameplay screenshot](screenshot.png)
+
 ### Gameplay Overview
 
 - **Goal**: Stop waves of barbarians from reaching your base.
