@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://dx1cje53wf0p2"]
+
+[ext_resource type="Script" path="res://DifficultyManager/difficulty_manager.gd" id="1_t8o4f"]
+
+[sub_resource type="Curve" id="Curve_4od1v"]
+min_value = 0.25
+max_value = 3.0
+_data = [Vector2(0, 3), 0.0, -0.861263, 0, 0, Vector2(1, 0.25), -7.17722, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_km23i"]
+min_value = 10.0
+max_value = 150.0
+_data = [Vector2(0, 39.2308), 0.0, 110.77, 0, 1, Vector2(0.99999, 150), 110.77, 0.0, 1, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[node name="DifficultyManager" type="Node"]
+script = ExtResource("1_t8o4f")
+spawn_time_curve = SubResource("Curve_4od1v")
+enemy_health_curve = SubResource("Curve_km23i")
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
