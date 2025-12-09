@@ -6,7 +6,7 @@ If too many barbarians reach the base, you lose; if you hold out, you win.
 
 ### Screenshot
 
-![Gameplay screenshot](screenshot.png)
+![Gameplay screenshot](screenshot.jpeg)
 
 ### Gameplay Overview
 
